@@ -1,0 +1,5 @@
+[
+  {"question": "Why is chunking useful in RAG?", "expected_answer": "Chunking creates focused pieces that can be retrieved efficiently while overlap preserves context.", "relevant_chunk_ids": ["sample_txt_1", "sample_txt_2"]},
+  {"question": "Why are vector retrieval and reranking separate?", "expected_answer": "Vector retrieval quickly finds candidates and reranking more precisely orders them.", "relevant_chunk_ids": ["sample_txt_3", "sample_txt_4"]},
+  {"question": "How does RAG reduce hallucination?", "expected_answer": "It grounds an LLM answer in retrieved context, although it does not guarantee correctness.", "relevant_chunk_ids": ["sample_txt_0", "sample_txt_5"]}
+]
